@@ -4,7 +4,6 @@
 **Company:** [Jelou AI](https://jelou.ai) — Conversational AI platform operating across Latin America (Mexico & Andean region)  
 **Deliverables:** Revenue Review presentation (5 slides) + Revenue & CRM Glossary  
 **Time constraint:** 90 minutes maximum  
-**Outcome:** Process closed — another candidate was selected
 
 ---
 
